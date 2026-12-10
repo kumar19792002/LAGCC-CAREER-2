@@ -1,30 +1,31 @@
-# React + TypeScript + Vite
+# TAPCareer Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A landing-page prototype for **TAPCareer**, a career-prep tool idea for college students: get a resume review and a clear plan *before* meeting a career advisor.
 
-Currently, two official plugins are available:
+It is the React version of the same idea as my [LAGCC Career Assistant](https://github.com/kumar19792002/lagcc-career-assistant-hackathon) hackathon project.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![TAPCareer home page](screenshots/home.png)
 
-## Expanding the ESLint configuration
+## What's on the page
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+- **Hero section:** the main message and a "Get Started" button
+- **Key features:** instant resume review, personalized career roadmap, interview practice, advisor-meeting prep
+- **How it works:** a three-step process
+- **Testimonials and stats:** placeholder content for the prototype (not real users)
 
-- Configure the top-level `parserOptions` property like this:
+## Tech
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+React · TypeScript · Vite · Tailwind CSS · shadcn/ui (Radix UI) · built with the Tempo visual editor
+
+There is also a plain HTML/CSS/JS version of the page: `index-html.html`, `styles.css`, `script.js`.
+
+## Run it
+
+```bash
+npm install
+npm run dev
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+Then open the address Vite prints (usually http://localhost:5173).
+
+Or just open `index-html.html` in a browser to see the static version.
